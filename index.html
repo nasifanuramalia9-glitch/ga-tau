@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesan Spesial ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e5ddd5;
+}
+
+.header {
+  background: #075e54;
+  color: white;
+  padding: 18px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.chat {
+  padding: 20px 12px;
+}
+
+.message {
+  background: #dcf8c6;
+  padding: 15px;
+  border-radius: 12px 12px 2px 12px;
+  max-width: 90%;
+  margin-left: auto;
+  box-shadow: 0 1px 2px #aaa;
+  line-height: 1.6;
+  font-size: 15px;
+}
+
+.more {
+  display: none;
+  margin-top: 12px;
+}
+
+button {
+  background: none;
+  border: none;
+  color: #128c7e;
+  font-weight: bold;
+  padding: 10px 0 0;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.time {
+  text-align: right;
+  color: #777;
+  font-size: 11px;
+  margin-top: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  ❤️ Pesan
+</div>
+
+<div class="chat">
+  <div class="message">
+
+    <b>Woiii!!</b><br><br>
+
+    <b>HAPPY BIRTHDAY! 🎂</b><br>
+    Selamat ulang tahun yang ke-22!
+
+    <div id="more" class="more">
+
+      Hari Minggu, 28 November 2004,
+      menjadi hari istimewa ketika kamu hadir ke dunia.
+
+      <br><br>
+
+      Sudah 8.035 hari kamu menjalani kehidupan,
+      melewati berbagai cerita, perjuangan,
+      kebahagiaan, dan pengalaman.
+
+      <br><br>
+
+      Semoga kamu selalu diberikan kesehatan,
+      kebahagiaan, umur panjang, dan kemudahan
+      dalam setiap langkahmu.
+
+      <br><br>
+
+      Semoga semua impian yang kamu inginkan
+      perlahan menjadi kenyataan.
+
+      <br><br>
+
+      Tetaplah menjadi seseorang yang istimewa.
+      Jangan pernah berhenti tersenyum.
+
+      <br><br>
+
+      Once again, Happy Birthday. ❤️
+
+      <br><br>
+
+      <b>28 November — A special day
+      for someone special.</b>
+
+    </div>
+
+    <button id="btn" onclick="bukaPesan()">
+      Baca selengkapnya
+    </button>
+
+    <div class="time">19.30 ✓✓</div>
+
+  </div>
+</div>
+
+<script>
+function bukaPesan() {
+  const pesan = document.getElementById("more");
+  const tombol = document.getElementById("btn");
+
+  if (pesan.style.display === "block") {
+    pesan.style.display = "none";
+    tombol.innerText = "Baca selengkapnya";
+  } else {
+    pesan.style.display = "block";
+    tombol.innerText = "Tutup pesan";
+  }
+}
+</script>
+
+</body>
+</html>
